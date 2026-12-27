@@ -19,14 +19,14 @@ export function Avatar({ name, size = "md", className = "" }: AvatarProps) {
     : "CA";
 
   const sizeClasses = {
-    sm: "w-8 h-8 text-xs",
+    sm: "w-8 h-8 text-sm",
     md: "w-10 h-10 text-sm",
     lg: "w-14 h-14 text-base font-bold",
   };
 
   return (
     <div
-      className={`rounded-full bg-gradient-to-tr from-[var(--brand-primary)] to-amber-400 text-white font-mono font-bold flex items-center justify-center shadow-md border border-white/20 select-none ${sizeClasses[size]} ${className}`}
+      className={`rounded-full bg-gradient-to-tr from-[var(--brand-primary)] to-amber-400 text-white font-bold flex items-center justify-center shadow-md border border-white/20 select-none ${sizeClasses[size]} ${className}`}
     >
       {initials}
     </div>

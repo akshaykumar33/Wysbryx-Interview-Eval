@@ -42,7 +42,7 @@ export default function SavedModal({ isOpen, records, onClose, onSelect, onDelet
               <div
                 key={r.id}
                 onClick={() => onSelect(r.id)}
-                className="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-800/80 bg-slate-50 dark:bg-slate-900/40 hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:border-amber-500/50 cursor-pointer transition-all group"
+                className="flex items-center justify-between p-4 rounded-xl border border-slate-200 dark:border-slate-800/80 bg-slate-50 dark:bg-slate-900/40 hover:bg-slate-100 dark:hover:bg-slate-800/60 hover:border-amber-500/50 cursor-pointer transition group"
               >
                 <div className="flex items-center gap-3.5">
                   <Avatar name={r.candidate} size="md" />
@@ -51,7 +51,7 @@ export default function SavedModal({ isOpen, records, onClose, onSelect, onDelet
                       {r.candidate}
                       <Badge variant={r.hiringDecision.includes("Hire") ? "good" : "risk"}>{r.hiringDecision}</Badge>
                     </div>
-                    <div className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-1 flex items-center gap-3">
+                    <div className="text-sm text-slate-500 dark:text-slate-500 mt-1 flex items-center gap-3">
                       <span>{r.role}</span>
                       <span className="flex items-center gap-1"><Calendar className="h-3 w-3" /> {new Date(r.date).toLocaleDateString()}</span>
                     </div>
@@ -60,8 +60,8 @@ export default function SavedModal({ isOpen, records, onClose, onSelect, onDelet
 
                 <div className="flex items-center gap-4">
                   <div className="text-right">
-                    <span className="font-mono font-bold text-base text-amber-500">{r.overallScore}</span>
-                    <span className="text-xs text-slate-500 dark:text-slate-400 font-mono">/100</span>
+                    <span className=" font-bold text-base text-amber-500">{r.overallScore}</span>
+                    <span className="text-sm text-slate-500 dark:text-slate-500">/100</span>
                   </div>
                   <button
                     type="button"
@@ -74,7 +74,7 @@ export default function SavedModal({ isOpen, records, onClose, onSelect, onDelet
                   >
                     <Trash2 className="h-4 w-4" />
                   </button>
-                  <ChevronRight className="h-4 w-4 text-slate-400 group-hover:text-amber-500 transition-colors" />
+                  <ChevronRight className="h-4 w-4 text-slate-500 group-hover:text-amber-500 transition-colors" />
                 </div>
               </div>
             ))
@@ -84,7 +84,7 @@ export default function SavedModal({ isOpen, records, onClose, onSelect, onDelet
         {/* Footer */}
         <div className="border-t border-slate-200 dark:border-slate-800 p-4 bg-slate-50 dark:bg-slate-900/60 flex justify-end">
           <Button variant="secondary" size="sm" onClick={onClose}>
-            Close Drawer
+            Close
           </Button>
         </div>
       </div>

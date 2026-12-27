@@ -51,7 +51,7 @@ export function ExecutiveProfileHeader({
             <div className="flex items-center gap-3 flex-wrap">
               {onCandidateNameChange ? (
                 <div className="relative flex-1 min-w-[200px]">
-                  <User className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-400" />
+                  <User className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-slate-500" />
                   <input
                     type="text"
                     value={profile.name}
@@ -76,10 +76,10 @@ export function ExecutiveProfileHeader({
             </div>
 
             {/* Email, Experience & Current Company Live Inputs */}
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs font-mono text-slate-500 dark:text-slate-400">
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 text-sm text-slate-500 dark:text-slate-500">
               {onEmailChange ? (
                 <div className="relative">
-                  <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-400" />
+                  <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-500" />
                   <input
                     type="email"
                     value={profile.email}
@@ -94,7 +94,7 @@ export function ExecutiveProfileHeader({
 
               {onExperienceChange ? (
                 <div className="relative">
-                  <Clock className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-400" />
+                  <Clock className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-500" />
                   <input
                     type="text"
                     value={profile.experience}
@@ -109,7 +109,7 @@ export function ExecutiveProfileHeader({
 
               {onCompanyChange ? (
                 <div className="relative">
-                  <Building2 className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-400" />
+                  <Building2 className="absolute left-3 top-1/2 -translate-y-1/2 h-3.5 w-3.5 text-slate-500" />
                   <input
                     type="text"
                     value={profile.currentCompany}
@@ -129,17 +129,17 @@ export function ExecutiveProfileHeader({
         {report && (
           <div className="flex items-center gap-4 border-t md:border-t-0 md:border-l border-slate-200 dark:border-slate-800 pt-4 md:pt-0 md:pl-6">
             <div className="text-right">
-              <Badge variant={getDecisionVariant(report.hiringDecision)} className="text-xs px-3 py-1 font-bold">
+              <Badge variant={getDecisionVariant(report.hiringDecision)} className="text-sm px-3 py-1 font-bold">
                 {report.hiringDecision}
               </Badge>
-              <div className="text-xs text-slate-500 dark:text-slate-400 font-mono mt-1">
+              <div className="text-sm text-slate-500 dark:text-slate-500 mt-1">
                 Confidence: {report.confidence}
               </div>
             </div>
 
             <div className="w-14 h-14 rounded-xl bg-amber-500/10 border border-amber-500 flex flex-col items-center justify-center shadow-lg">
-              <span className="text-lg font-extrabold text-amber-500 font-mono leading-none">{report.overallScore}</span>
-              <span className="text-[9px] font-mono text-slate-500 dark:text-slate-400 mt-0.5">/ 100</span>
+              <span className="text-lg font-extrabold text-amber-500 leading-none">{report.overallScore}</span>
+              <span className="text-xs text-slate-500 dark:text-slate-500 mt-0.5">/ 100</span>
             </div>
           </div>
         )}

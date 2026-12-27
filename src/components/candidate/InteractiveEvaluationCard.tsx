@@ -39,7 +39,7 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
   return (
     <div
       id={id}
-      className="rounded-3xl border border-slate-200 dark:border-slate-800/60 bg-white/90 dark:bg-[#0E131F]/70 backdrop-blur-xl p-6 md:p-7 shadow-xl shadow-slate-200/50 dark:shadow-none hover:border-slate-300 dark:hover:border-slate-700/80 transition-all space-y-5"
+      className="rounded-3xl border border-slate-200 dark:border-slate-800/60 bg-white/90 dark:bg-[#0E131F]/70 backdrop-blur-xl p-6 md:p-7 shadow-xl dark:shadow-none hover:border-slate-300 dark:hover:border-slate-700/80 transition space-y-5"
     >
       {/* Top Header Row */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -65,9 +65,9 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
             <button
               type="button"
               onClick={() => onCoveredChange(true)}
-              className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition-all cursor-pointer ${
+              className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-semibold transition cursor-pointer ${
                 covered === true
-                  ? "bg-emerald-500 text-white shadow-md shadow-emerald-500/20"
+                  ? "bg-emerald-700 text-white shadow-md"
                   : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
               }`}
             >
@@ -77,9 +77,9 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
             <button
               type="button"
               onClick={() => onCoveredChange(false)}
-              className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold transition-all cursor-pointer ${
+              className={`flex items-center gap-1.5 px-3 py-1 rounded-full text-sm font-semibold transition cursor-pointer ${
                 covered === false
-                  ? "bg-rose-500 text-white shadow-md shadow-rose-500/20"
+                  ? "bg-rose-700 text-white shadow-md"
                   : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-200"
               }`}
             >
@@ -88,7 +88,7 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
           </div>
 
           {/* Active Score Pill Badge */}
-          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/40 text-amber-600 dark:text-amber-400 font-mono text-xs font-extrabold shadow-sm">
+          <div className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/40 text-amber-600 dark:text-amber-400 text-sm font-extrabold shadow-sm">
             <span>{score > 0 ? `${score} / 10` : "Unrated"}</span>
           </div>
         </div>
@@ -96,8 +96,8 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
 
       {/* Soothing Segmented Rating Bar */}
       <div className="space-y-2">
-        <div className="flex items-center justify-between text-[11px] font-mono font-semibold text-slate-500 dark:text-slate-400 tracking-wider">
-          <span className="flex items-center gap-1.5 text-amber-500 uppercase">
+        <div className="flex items-center justify-between text-xs font-semibold text-slate-500 dark:text-slate-500">
+          <span className="flex items-center gap-1.5 text-amber-500">
             <Sparkles className="h-3.5 w-3.5" /> Rating Score
           </span>
           <span className="text-slate-800 dark:text-slate-300 font-bold">{score > 0 ? `${score} Points` : "Select 1 - 10"}</span>
@@ -111,9 +111,9 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
                 key={num}
                 type="button"
                 onClick={() => onScoreChange(num)}
-                className={`py-2 rounded-xl text-xs font-bold font-mono transition-transform duration-100 active:scale-95 cursor-pointer flex items-center justify-center ${
+                className={`py-2 rounded-xl text-sm font-bold transition-transform duration-100 active:scale-95 cursor-pointer flex items-center justify-center ${
                   isSelected
-                    ? "bg-gradient-to-r from-amber-500 to-amber-600 text-white shadow-lg shadow-amber-500/30 scale-105"
+                    ? "bg-gradient-to-r from-amber-500 to-amber-600 text-white shadow-lg scale-105"
                     : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-200 dark:hover:bg-slate-900"
                 }`}
               >
@@ -132,7 +132,7 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
               key={chip}
               type="button"
               onClick={() => handleChipClick(chip)}
-              className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-900/80 border border-slate-300 dark:border-slate-800 text-[11px] text-slate-700 dark:text-slate-300 hover:border-amber-500/60 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10 transition-all cursor-pointer shadow-sm flex items-center gap-1"
+              className="px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-900/80 border border-slate-300 dark:border-slate-800 text-xs text-slate-700 dark:text-slate-300 hover:border-amber-500/60 hover:text-amber-600 dark:hover:text-amber-400 hover:bg-amber-500/10 transition cursor-pointer shadow-sm flex items-center gap-1"
             >
               <Sparkles className="h-3 w-3 text-amber-500" /> {chip}
             </button>
@@ -142,7 +142,7 @@ export const InteractiveEvaluationCard = memo(function InteractiveEvaluationCard
 
       {/* Rich Text Tap Editor */}
       <div className="space-y-1.5 pt-1">
-        <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-500 dark:text-slate-400 font-semibold uppercase tracking-wider">
+        <div className="flex items-center gap-1.5 text-xs text-slate-500 dark:text-slate-500 font-semibold">
           <MessageSquare className="h-3.5 w-3.5 text-amber-500" /> Evaluation Notes & Observations
         </div>
         <RichTapEditor

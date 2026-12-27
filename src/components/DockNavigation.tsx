@@ -47,7 +47,7 @@ export function DockNavigation({
             <div className="font-extrabold text-lg text-[var(--text-contrast)] tracking-tight leading-none">
               wys<span className="text-[var(--brand-primary)]">bryx</span>
             </div>
-            <div className="text-[9.5px] font-mono text-[var(--text-muted)] uppercase tracking-wider mt-0.5">
+            <div className="text-[9.5px] text-[var(--text-muted)] mt-0.5">
               AI Interview Platform
             </div>
           </div>
@@ -56,11 +56,11 @@ export function DockNavigation({
         {/* Command Menu Search Trigger */}
         <button
           onClick={onOpenCommand}
-          className="hidden md:flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-3.5 py-1.5 text-xs text-[var(--text-muted)] hover:border-[var(--border-hover)] hover:text-[var(--text-contrast)] transition-all shadow-sm"
+          className="hidden md:flex items-center gap-2 rounded-xl border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-3.5 py-1.5 text-sm text-[var(--text-muted)] hover:border-[var(--border-hover)] hover:text-[var(--text-contrast)] transition shadow-sm"
         >
           <Search className="h-3.5 w-3.5" />
           <span>Search categories or press ⌘K...</span>
-          <kbd className="ml-2 font-mono text-[10px] bg-[var(--bg-surface-elevated)] px-1.5 py-0.5 rounded text-[var(--text-body)] border border-[var(--border-subtle)]">
+          <kbd className="ml-2 text-xs bg-[var(--bg-surface-elevated)] px-1.5 py-0.5 rounded text-[var(--text-body)] border border-[var(--border-subtle)]">
             ⌘K
           </kbd>
         </button>
@@ -72,21 +72,21 @@ export function DockNavigation({
             onChange={(e) => {}}
             placeholder="Candidate Name..."
             readOnly
-            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-3 py-1.5 text-xs text-[var(--text-contrast)] focus:border-[var(--brand-primary)] focus:outline-none pointer-events-none"
+            className="w-full rounded-lg border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-3 py-1.5 text-sm text-[var(--text-contrast)] focus:border-[var(--brand-primary)] focus:outline-none pointer-events-none"
           />
         </div>
 
         {/* Live Auto-Save & Progress Capsule */}
         <div className="hidden lg:flex items-center gap-3 rounded-full border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-3.5 py-1.5">
           {autoSaveTime && (
-            <div className="flex items-center gap-1 text-[10.5px] font-mono text-emerald-400">
+            <div className="flex items-center gap-1 text-[10.5px] text-emerald-400">
               <CheckCircle className="h-3 w-3" /> Auto-saved {autoSaveTime}
             </div>
           )}
           <div className="w-12 h-1 bg-[var(--bg-surface-elevated)] rounded-full overflow-hidden">
-            <div className="h-full bg-[var(--brand-primary)] transition-all duration-300" style={{ width: `${progressPct}%` }} />
+            <div className="h-full bg-[var(--brand-primary)] transition duration-300" style={{ width: `${progressPct}%` }} />
           </div>
-          <span className="font-mono text-[11px] text-[var(--text-body)] font-semibold">{ratedCount}/{totalCats}</span>
+          <span className=" text-xs text-[var(--text-body)] font-semibold">{ratedCount}/{totalCats}</span>
         </div>
 
         {/* Actions Dock */}
