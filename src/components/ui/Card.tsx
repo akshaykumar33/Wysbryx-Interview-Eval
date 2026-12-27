@@ -14,9 +14,9 @@ export function Card({
   className = "",
   ...props
 }: CardProps) {
-  const base = "rounded-3xl transition-all duration-200 border";
+  const base = "rounded-3xl transition duration-200 border";
   const glassStyle = glass
-    ? "bg-white/80 dark:bg-[#0E131F]/70 border-slate-200 dark:border-slate-800/80 backdrop-blur-xl shadow-xl shadow-slate-200/50 dark:shadow-none"
+    ? "bg-white/80 dark:bg-[#0E131F]/70 border-slate-200 dark:border-slate-800/80 backdrop-blur-xl shadow-xl dark:shadow-none"
     : "bg-white dark:bg-[#0E131F] border-slate-200 dark:border-slate-800";
   const hoverStyle = hoverable ? "hover:border-slate-300 dark:hover:border-slate-700 hover:shadow-2xl" : "";
 

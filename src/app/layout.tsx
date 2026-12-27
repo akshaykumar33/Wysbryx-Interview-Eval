@@ -1,11 +1,14 @@
 import type { Metadata } from "next";
 import { ThemeProvider } from "@/components/ThemeProvider";
 import { Toaster } from "sonner";
+import { Figtree } from "next/font/google";
 import "./globals.css";
 
+const figtree = Figtree({ subsets: ["latin"], variable: "--font-figtree", display: "swap" });
+
 export const metadata: Metadata = {
-  title: "wysbryx — Intelligence-Driven Technical Interview Suite",
-  description: "Enterprise technical interview scorecard and evaluation platform.",
+  title: "Wysbryx Interview Evaluation",
+  description: "Score technical interviews topic by topic and turn them into a hiring report.",
 };
 
 export default function RootLayout({
@@ -14,11 +17,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning className="h-full antialiased">
-      <body className="min-h-full flex flex-col font-sans bg-slate-50 dark:bg-[#080B11] text-slate-900 dark:text-slate-100 transition-colors duration-300">
-        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
+    <html lang="en" suppressHydrationWarning className={`${figtree.variable} h-full antialiased`}>
+      <body className="min-h-full flex flex-col font-sans text-slate-900 dark:text-slate-100 ">
+        <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
           {children}
-          <Toaster position="bottom-right" theme="dark" />
+          <Toaster position="top-center" />
         </ThemeProvider>
       </body>
     </html>

@@ -50,7 +50,7 @@ export function CandidateHero({
               <select
                 value={role}
                 onChange={(e) => onRoleChange(e.target.value)}
-                className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-2.5 py-1 text-xs text-[var(--brand-primary)] font-semibold focus:outline-none cursor-pointer"
+                className="rounded-md border border-[var(--border-subtle)] bg-[var(--bg-surface-subtle)] px-2.5 py-1 text-sm text-[var(--brand-primary)] font-semibold focus:outline-none cursor-pointer"
               >
                 <option value="Staff / Sr Backend Eng">Staff / Sr Backend Eng</option>
                 <option value="Staff / Sr Frontend Eng">Staff / Sr Frontend Eng</option>
@@ -60,7 +60,7 @@ export function CandidateHero({
               </select>
 
               {reportDate && (
-                <div className="flex items-center gap-1 text-xs text-[var(--text-muted)] font-mono">
+                <div className="flex items-center gap-1 text-sm text-[var(--text-muted)]">
                   <Clock className="h-3.5 w-3.5" />
                   {new Date(reportDate).toLocaleDateString()}
                 </div>
@@ -72,17 +72,17 @@ export function CandidateHero({
         {report && (
           <div className="flex items-center gap-4">
             <div className="text-right">
-              <Badge variant={getDecisionVariant(report.hiringDecision)} className="text-xs px-3.5 py-1 font-bold">
+              <Badge variant={getDecisionVariant(report.hiringDecision)} className="text-sm px-3.5 py-1 font-bold">
                 {report.hiringDecision}
               </Badge>
-              <div className="text-xs text-[var(--text-body)] font-mono mt-1">
+              <div className="text-sm text-[var(--text-body)] mt-1">
                 Confidence: {report.confidence}
               </div>
             </div>
 
             <div className="w-16 h-16 rounded-2xl bg-[var(--brand-primary-glow)] border border-[var(--brand-primary)] flex flex-col items-center justify-center shadow-lg">
               <span className="text-xl font-extrabold text-[var(--brand-primary)] leading-none">{report.overallScore}</span>
-              <span className="text-[9px] font-mono text-[var(--text-muted)] mt-0.5">/ 100</span>
+              <span className="text-xs text-[var(--text-muted)] mt-0.5">/ 100</span>
             </div>
           </div>
         )}

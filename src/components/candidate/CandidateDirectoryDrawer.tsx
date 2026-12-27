@@ -34,7 +34,7 @@ export function CandidateDirectoryDrawer({
             </button>
           </div>
 
-          <p className="text-xs text-slate-400">
+          <p className="text-sm text-slate-500">
             Select any candidate from the directory pipeline below to inspect their executive profile, evaluation status, and analytics report.
           </p>
 

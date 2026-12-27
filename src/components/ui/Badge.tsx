@@ -7,7 +7,7 @@ export interface BadgeProps extends React.HTMLAttributes<HTMLSpanElement> {
 }
 
 export function Badge({ className = "", variant = "neutral", children, ...props }: BadgeProps) {
-  const base = "inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-[11px] font-mono font-semibold uppercase tracking-wider border";
+  const base = "inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md text-xs font-semibold border";
   
   const variants = {
     good: "bg-[var(--semantic-good-bg)] border-[var(--semantic-good)] text-[var(--semantic-good)]",

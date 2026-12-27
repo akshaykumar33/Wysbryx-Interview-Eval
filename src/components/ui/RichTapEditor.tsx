@@ -38,7 +38,7 @@ export function RichTapEditor({ value, onChange, placeholder }: RichTapEditorPro
   };
 
   return (
-    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-[#0B0F19]/90 shadow-sm overflow-hidden focus-within:border-amber-500/80 transition-all">
+    <div className="rounded-2xl border border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-[#0B0F19]/90 shadow-sm overflow-hidden focus-within:border-amber-500/80 transition">
       {/* Format Tap Bar */}
       <div className="flex items-center justify-between gap-1 border-b border-slate-200 dark:border-slate-800/80 bg-slate-50 dark:bg-slate-950/70 px-3 py-1.5 overflow-x-auto">
         <div className="flex items-center gap-1">
@@ -93,7 +93,7 @@ export function RichTapEditor({ value, onChange, placeholder }: RichTapEditorPro
           </button>
         </div>
 
-        <span className="text-[10px] font-mono text-amber-500 font-semibold flex items-center gap-1">
+        <span className="text-xs text-amber-500 font-semibold flex items-center gap-1">
           <Sparkles className="h-3 w-3" /> Rich Tap Editor
         </span>
       </div>
@@ -104,7 +104,7 @@ export function RichTapEditor({ value, onChange, placeholder }: RichTapEditorPro
         onChange={(e) => onChange(e.target.value)}
         placeholder={placeholder}
         rows={3}
-        className="w-full bg-transparent px-4 py-3 text-xs md:text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none resize-y font-sans leading-relaxed"
+        className="w-full bg-transparent px-4 py-3 text-sm text-slate-900 dark:text-slate-100 placeholder:text-slate-400 dark:placeholder:text-slate-600 focus:outline-none resize-y font-sans leading-relaxed"
       />
     </div>
   );

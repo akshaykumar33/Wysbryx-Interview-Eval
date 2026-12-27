@@ -115,7 +115,7 @@ interface EvalStore {
   resetForNewCandidate: () => void;
   startEvaluation: () => void;
   selectCandidate: (cand: CandidateProfile) => void;
-  loadAyushData: () => void;
+  loadSampleData: () => void;
   generateReport: () => void;
 }
 
@@ -411,20 +411,20 @@ export const useEvalStore = create<EvalStore>((set, get) => ({
     syncCandidateToServer(updatedCand);
   },
 
-  loadAyushData: async () => {
-    // Load Ayush from server API
+  loadSampleData: async () => {
+    // Load sample from server API
     try {
       const res = await fetch("/api/candidates");
       if (res.ok) {
         const data = await res.json();
-        const ayush = (data.candidates || []).find((c: CandidateProfile) => c.id === "cand-ayush");
-        if (ayush) {
-          get().selectCandidate(ayush);
+        const sample = (data.candidates || []).find((c: CandidateProfile) => c.id === "cand-sample-1");
+        if (sample) {
+          get().selectCandidate(sample);
           return;
         }
       }
     } catch (e) {
-      console.error("Failed to load Ayush data from API:", e);
+      console.error("Failed to load sample data from API:", e);
     }
   },
 

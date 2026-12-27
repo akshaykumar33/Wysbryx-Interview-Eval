@@ -1,25 +1,25 @@
 import { CandidateProfile } from "@/types/candidate";
 import { SavedRecord, StateMap } from "@/types/evaluation";
 
-// ─── Seed Data: Dhaval Prasad ─────────────────────────────────
+// ─── Seed Data: Meera Nambiar ─────────────────────────────────
 
-const DHAVAL_EVALUATION_DATA: StateMap = {
-  "Product Thinking": { score: 8, covered: true, notes: "• Scoped edge cases \n• Identified user personas\n • Built his own application with a unique fashion-focused purpose. Demonstrated strong product thinking." },
+const MEERA_EVALUATION_DATA: StateMap = {
+  "Product Thinking": { score: 8, covered: true, notes: "• Scoped edge cases \n• Identified user personas\n • Built and shipped a personal application. Demonstrated strong product thinking." },
   "Requirement Analysis": { score: 7, covered: true, notes: "• Good enough understanding of requirements and reasoning." },
   "Clarification Questions": { score: 7, covered: true, notes: "• Asked relevant clarification questions before implementation." },
   "MVP Thinking": { score: 7, covered: true, notes: "• Good understanding of MVP prioritization and feature scoping." },
-  "System Design": { score: 7, covered: true, notes: "• Shared  practical DB migration knowledge instead of relying solely on the Strangler Pattern." },
+  "System Design": { score: 7, covered: true, notes: "• Shared practical DB migration knowledge instead of relying solely on the Strangler Pattern." },
   HLD: { score: 6, covered: true, notes: "• Knowledge of Pinecone and gamification experience for CMS systems.\n" },
   LLD: { score: 5, covered: false, notes: "• No detailed observations provided." },
   "Database Design": { score: 5, covered: true, notes: "• No additional evaluation." },
   "API Design": { score: 5, covered: true, notes: "• Fair enough." },
   "Design Patterns": { score: 1, covered: false, notes: "• Indicates weak explicit use of design patterns." },
-  RBAC: { score: 5, covered: true, notes: "• Have info but not much to explain difference between Authentication and Authoization." },
+  RBAC: { score: 5, covered: true, notes: "• Have info but not much to explain difference between Authentication and Authorization." },
   "Multi Tenancy": { score: 1, covered: false, notes: "" },
   Security: { score: 8, covered: true, notes: "• Good awareness of AI-related security edge cases and security concepts." },
   Scalability: { score: 1, covered: false, notes: "" },
   Performance: { score: 4, covered: false, notes: "" },
-  "AI Usage": { score: 9, covered: true, notes: "• Good understanding of AI guardrails, safety, production AI workflows, and capable of building AI applications for fashion. Experience with AI IDEs." },
+  "AI Usage": { score: 9, covered: true, notes: "• Good understanding of AI guardrails, safety, production AI workflows, and capable of building AI applications. Experience with AI IDEs." },
   "Prompt Engineering": { score: 8, covered: true, notes: "• Demonstrated prompt chaining and strong role-based prompting rather than hardcoded prompts." },
   "Debugging Ability": { score: 6, covered: true, notes: "• Average" },
   Communication: { score: 0, covered: true, notes: "• Strong product engineering mindset, AI workflow understanding, Full-Stack knowledge, and DB migration experience." },
@@ -29,25 +29,25 @@ const DHAVAL_EVALUATION_DATA: StateMap = {
   "Learning Mindset": { score: 7, covered: true, notes: "• Demonstrated a product-oriented learning mindset and willingness to learn continuously." },
 };
 
-const DHAVAL_PROFILE: CandidateProfile = {
-  id: "cand-new-1785843546638",
-  name: "Dhaval Prasad",
+const MEERA_PROFILE: CandidateProfile = {
+  id: "cand-sample-2",
+  name: "Meera Nambiar",
   role: "AI / ML Engineer",
   experience: "3 Years",
-  email: "dhavaljprasad@gmail.com",
+  email: "meera.nambiar@example.com",
   phone: "",
   location: "",
-  currentCompany: "Moon Kind",
+  currentCompany: "Sample Studio",
   skills: [],
   evaluationStatus: "Completed",
-  interviewerName: "Akshaykumar Patil",
+  interviewerName: "Sample Interviewer",
   interviewDate: "2026-08-04",
-  state: DHAVAL_EVALUATION_DATA,
+  state: MEERA_EVALUATION_DATA,
   report: {
     overallScore: 56,
     hiringDecision: "Lean Hire",
     confidence: "High",
-    summary: "Dhaval Prasad demonstrated strong practical capabilities in Product Thinking, Requirement Analysis, Clarification Questions, MVP Thinking, System Design, Security, AI Usage, Prompt Engineering, Learning Mindset for the AI / ML Engineer role. However, key growth areas were identified in LLD, Database Design, API Design, Design Patterns. Recommended for a Lean Hire / Growth plan with targeted architectural mentoring.",
+    summary: "Meera Nambiar demonstrated strong practical capabilities in Product Thinking, Requirement Analysis, Clarification Questions, MVP Thinking, System Design, Security, AI Usage, Prompt Engineering, Learning Mindset for the AI / ML Engineer role. However, key growth areas were identified in LLD, Database Design, API Design, Design Patterns. Recommended for a Lean Hire / Growth plan with targeted architectural mentoring.",
     groupScores: [
       { title: "Product & Requirements", score: 73 },
       { title: "System & Architecture", score: 48 },
@@ -56,22 +56,22 @@ const DHAVAL_PROFILE: CandidateProfile = {
       { title: "Human Skills & Leadership", score: 70 },
     ],
     categories: [
-      { name: "Product Thinking", score: 8, evidence: "• Scoped edge cases \n• Identified user personas\n • Built his own application with a unique fashion-focused purpose. Demonstrated strong product thinking.", strengths: "Exceptional execution & depth in Product Thinking.", suggestions: "Continue driving standards." },
+      { name: "Product Thinking", score: 8, evidence: "• Scoped edge cases \n• Identified user personas\n • Built and shipped a personal application. Demonstrated strong product thinking.", strengths: "Exceptional execution & depth in Product Thinking.", suggestions: "Continue driving standards." },
       { name: "Requirement Analysis", score: 7, evidence: "• Good enough understanding of requirements and reasoning.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
       { name: "Clarification Questions", score: 7, evidence: "• Asked relevant clarification questions before implementation.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
       { name: "MVP Thinking", score: 7, evidence: "• Good understanding of MVP prioritization and feature scoping.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
-      { name: "System Design", score: 7, evidence: "• Shared  practical DB migration knowledge instead of relying solely on the Strangler Pattern.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
+      { name: "System Design", score: 7, evidence: "• Shared practical DB migration knowledge instead of relying solely on the Strangler Pattern.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
       { name: "HLD", score: 6, evidence: "• Knowledge of Pinecone and gamification experience for CMS systems.\n", strengths: "Competent capability.", suggestions: "Continue driving standards." },
       { name: "LLD", score: 5, evidence: "• No detailed observations provided.", strengths: "", suggestions: "Requires further strengthening in LLD." },
       { name: "Database Design", score: 5, evidence: "• No additional evaluation.", strengths: "", suggestions: "Requires further strengthening in Database Design." },
       { name: "API Design", score: 5, evidence: "• Fair enough.", strengths: "", suggestions: "Requires further strengthening in API Design." },
       { name: "Design Patterns", score: 1, evidence: "• Indicates weak explicit use of design patterns.", strengths: "", suggestions: "Requires further strengthening in Design Patterns." },
-      { name: "RBAC", score: 5, evidence: "• Have info but not much to explain difference between Authentication and Authoization.", strengths: "", suggestions: "Requires further strengthening in RBAC." },
+      { name: "RBAC", score: 5, evidence: "• Have info but not much to explain difference between Authentication and Authorization.", strengths: "", suggestions: "Requires further strengthening in RBAC." },
       { name: "Multi Tenancy", score: 1, evidence: "Demonstrated baseline understanding.", strengths: "", suggestions: "Requires further strengthening in Multi Tenancy." },
       { name: "Security", score: 8, evidence: "• Good awareness of AI-related security edge cases and security concepts.", strengths: "Exceptional execution & depth in Security.", suggestions: "Continue driving standards." },
       { name: "Scalability", score: 1, evidence: "Demonstrated baseline understanding.", strengths: "", suggestions: "Requires further strengthening in Scalability." },
       { name: "Performance", score: 4, evidence: "Demonstrated baseline understanding.", strengths: "", suggestions: "Requires further strengthening in Performance." },
-      { name: "AI Usage", score: 9, evidence: "• Good understanding of AI guardrails, safety, production AI workflows, and capable of building AI applications for fashion. Experience with AI IDEs.", strengths: "Exceptional execution & depth in AI Usage.", suggestions: "Continue driving standards." },
+      { name: "AI Usage", score: 9, evidence: "• Good understanding of AI guardrails, safety, production AI workflows, and capable of building AI applications. Experience with AI IDEs.", strengths: "Exceptional execution & depth in AI Usage.", suggestions: "Continue driving standards." },
       { name: "Prompt Engineering", score: 8, evidence: "• Demonstrated prompt chaining and strong role-based prompting rather than hardcoded prompts.", strengths: "Exceptional execution & depth in Prompt Engineering.", suggestions: "Continue driving standards." },
       { name: "Debugging Ability", score: 6, evidence: "• Average", strengths: "Competent capability.", suggestions: "Continue driving standards." },
       { name: "Communication", score: 0, evidence: "• Strong product engineering mindset, AI workflow understanding, Full-Stack knowledge, and DB migration experience.", strengths: "", suggestions: "Requires further strengthening in Communication." },
@@ -81,10 +81,10 @@ const DHAVAL_PROFILE: CandidateProfile = {
       { name: "Learning Mindset", score: 7, evidence: "• Demonstrated a product-oriented learning mindset and willingness to learn continuously.", strengths: "Competent capability.", suggestions: "Continue driving standards." },
     ],
     technicalBreakdown: [
-      { area: "Architecture Quality", note: "• Shared  practical DB migration knowledge instead of relying solely on the Strangler Pattern." },
+      { area: "Architecture Quality", note: "• Shared practical DB migration knowledge instead of relying solely on the Strangler Pattern." },
       { area: "Database Design", note: "• No additional evaluation." },
       { area: "Security", note: "• Good awareness of AI-related security edge cases and security concepts." },
-      { area: "RBAC", note: "• Have info but not much to explain difference between Authentication and Authoization." },
+      { area: "RBAC", note: "• Have info but not much to explain difference between Authentication and Authorization." },
       { area: "Multi Tenancy", note: "Multi-tenant architecture concepts." },
       { area: "API Design", note: "• Fair enough." },
       { area: "Scalability", note: "Scalability & queue management." },
@@ -103,15 +103,15 @@ const DHAVAL_PROFILE: CandidateProfile = {
       oneMonth: ["Participate in design reviews", "Shadow on-call rotation"],
       threeMonths: ["Drive feature development"],
     },
-    interviewerName: "Akshaykumar Patil",
+    interviewerName: "Sample Interviewer",
     interviewDate: "2026-08-04",
-    candidateEmail: "dhavaljprasad@gmail.com",
+    candidateEmail: "meera.nambiar@example.com",
   },
 };
 
-// ─── Seed Data: Ayush Jaiswal ─────────────────────────────────
+// ─── Seed Data: Rohan Dsouza ─────────────────────────────────
 
-const AYUSH_EVALUATION_DATA: StateMap = {
+const ROHAN_EVALUATION_DATA: StateMap = {
   "Product Thinking": { score: 4, covered: false, notes: "Missed. Limited product-thinking approach. Needs to explore the problem space more deeply before jumping into implementation and think from an end-user and business perspective." },
   "Requirement Analysis": { score: 4, covered: false, notes: "Missed. Requirement gathering was not structured enough. Needs better analysis of business requirements before designing the solution." },
   "Clarification Questions": { score: 6, covered: true, notes: "Average. Asked some questions but should ask more clarifying questions around edge cases, business rules, constraints, assumptions, and success criteria." },
@@ -137,25 +137,25 @@ const AYUSH_EVALUATION_DATA: StateMap = {
   "Learning Mindset": { score: 9, covered: true, notes: "Strong. Shows a positive learning attitude, focuses on requirement gathering, planning, execution, and understanding end-user needs before improving solutions." },
 };
 
-const AYUSH_PROFILE: CandidateProfile = {
-  id: "cand-ayush",
-  name: "Ayush Jaiswal",
+const ROHAN_PROFILE: CandidateProfile = {
+  id: "cand-sample-1",
+  name: "Rohan Dsouza",
   role: "Full Stack Engineer",
   experience: "2 Years",
-  email: "ayush60000@gmail.com",
-  phone: "+91 98765 43210",
+  email: "rohan.dsouza@example.com",
+  phone: "",
   location: "India",
-  currentCompany: "NA",
+  currentCompany: "Sample Labs",
   skills: ["React", "Node.js", "AI Prompts", "Debugging", "Communication"],
   evaluationStatus: "Completed",
-  interviewerName: "Akshaykumar Patil",
+  interviewerName: "Sample Interviewer",
   interviewDate: "2026-08-01",
-  state: AYUSH_EVALUATION_DATA,
+  state: ROHAN_EVALUATION_DATA,
   report: {
     overallScore: 56,
     hiringDecision: "Lean Hire",
     confidence: "High",
-    summary: "Ayush Jaiswal demonstrated strong practical capabilities in Performance, AI Usage, Prompt Engineering, Debugging Ability, Communication, Leadership, Ownership, Learning Mindset for the Full Stack Engineer role. However, key growth areas were identified in Product Thinking, Requirement Analysis, MVP Thinking, System Design. Recommended for a Lean Hire / Growth plan with targeted architectural mentoring.",
+    summary: "Rohan Dsouza demonstrated strong practical capabilities in Performance, AI Usage, Prompt Engineering, Debugging Ability, Communication, Leadership, Ownership, Learning Mindset for the Full Stack Engineer role. However, key growth areas were identified in Product Thinking, Requirement Analysis, MVP Thinking, System Design. Recommended for a Lean Hire / Growth plan with targeted architectural mentoring.",
     groupScores: [
       { title: "Product & Requirements", score: 45 },
       { title: "System & Architecture", score: 47 },
@@ -216,42 +216,42 @@ const AYUSH_PROFILE: CandidateProfile = {
       oneMonth: ["Participate in design reviews", "Shadow on-call rotation"],
       threeMonths: ["Drive feature development"],
     },
-    interviewerName: "Akshaykumar Patil",
+    interviewerName: "Sample Interviewer",
     interviewDate: "2026-08-01",
-    candidateEmail: "ayush60000@gmail.com",
+    candidateEmail: "rohan.dsouza@example.com",
   },
 };
 
 // ─── Seed Evaluation Records ──────────────────────────────────
 
-const AYUSH_EVAL_RECORD: SavedRecord = {
+const ROHAN_EVAL_RECORD: SavedRecord = {
   id: "eval-1785850022765",
-  candidate: "Ayush Jaiswal",
+  candidate: "Rohan Dsouza",
   role: "Full Stack Engineer",
   experience: "2 Years",
-  currentCompany: "NA",
+  currentCompany: "Sample Labs",
   date: "2026-08-01T00:00:00.000Z",
-  interviewerName: "Akshaykumar Patil",
-  candidateEmail: "ayush60000@gmail.com",
+  interviewerName: "Sample Interviewer",
+  candidateEmail: "rohan.dsouza@example.com",
   overallScore: 56,
   hiringDecision: "Lean Hire",
-  categories: AYUSH_EVALUATION_DATA,
-  report: AYUSH_PROFILE.report!,
+  categories: ROHAN_EVALUATION_DATA,
+  report: ROHAN_PROFILE.report!,
 };
 
-const DHAVAL_EVAL_RECORD: SavedRecord = {
+const MEERA_EVAL_RECORD: SavedRecord = {
   id: "eval-1785850102990",
-  candidate: "Dhaval Prasad",
+  candidate: "Meera Nambiar",
   role: "AI / ML Engineer",
   experience: "3 Years",
-  currentCompany: "Moon Kind",
+  currentCompany: "Sample Studio",
   date: "2026-08-04T00:00:00.000Z",
-  interviewerName: "Akshaykumar Patil",
-  candidateEmail: "dhavaljprasad@gmail.com",
+  interviewerName: "Sample Interviewer",
+  candidateEmail: "meera.nambiar@example.com",
   overallScore: 56,
   hiringDecision: "Lean Hire",
-  categories: DHAVAL_EVALUATION_DATA,
-  report: DHAVAL_PROFILE.report!,
+  categories: MEERA_EVALUATION_DATA,
+  report: MEERA_PROFILE.report!,
 };
 
 // ─── In-Memory Store (Global Singleton) ───────────────────────
@@ -265,8 +265,8 @@ function getCandidatesMap(): Map<string, CandidateProfile> {
   if (!globalForStore.candidatesMap) {
     globalForStore.candidatesMap = new Map<string, CandidateProfile>();
     // Seed with both candidate profiles
-    globalForStore.candidatesMap.set(DHAVAL_PROFILE.id, { ...DHAVAL_PROFILE });
-    globalForStore.candidatesMap.set(AYUSH_PROFILE.id, { ...AYUSH_PROFILE });
+    globalForStore.candidatesMap.set(MEERA_PROFILE.id, { ...MEERA_PROFILE });
+    globalForStore.candidatesMap.set(ROHAN_PROFILE.id, { ...ROHAN_PROFILE });
   }
   return globalForStore.candidatesMap;
 }
@@ -275,8 +275,8 @@ function getEvaluationsMap(): Map<string, SavedRecord> {
   if (!globalForStore.evaluationsMap) {
     globalForStore.evaluationsMap = new Map<string, SavedRecord>();
     // Seed with both evaluation records
-    globalForStore.evaluationsMap.set(AYUSH_EVAL_RECORD.id, { ...AYUSH_EVAL_RECORD });
-    globalForStore.evaluationsMap.set(DHAVAL_EVAL_RECORD.id, { ...DHAVAL_EVAL_RECORD });
+    globalForStore.evaluationsMap.set(ROHAN_EVAL_RECORD.id, { ...ROHAN_EVAL_RECORD });
+    globalForStore.evaluationsMap.set(MEERA_EVAL_RECORD.id, { ...MEERA_EVAL_RECORD });
   }
   return globalForStore.evaluationsMap;
 }
